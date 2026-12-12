@@ -85,3 +85,10 @@
 ## 📜 開源許可協議 (License)
 
 本專案全部文本與配套代碼基於 **[CC BY-SA 4.0 (創用 CC 姓名標示-相同方式分享 4.0 國際授權條款)](LICENSE)** 發布。歡迎自由閱讀、研習、分享、流通、引用及轉化為現代多媒體載體。
+
+---
+
+## Contributors & Acknowledgments
+
+- **[obhasashare2024-namo](https://github.com/obhasashare2024-namo)** — Project Lead & Maintainer
+- **Google Gemini & Anthropic Claude** — AI Engineering Collaborators (`Co-authored-by: Gemini`, `Co-authored-by: Claude`)
